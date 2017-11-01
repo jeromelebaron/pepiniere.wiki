@@ -18,4 +18,4 @@ Voir le test testReferences de la classe fr.netapsys.pepiniere.javase.fondamenta
 
 Créer un fichier du nom de votre choix qui contient un point d'entrée (méthode main) qui prendra le premier argument passé en paramètre et qui affichera en console "Bonjour xxx" ou xxx sera le premier paramètre.  
 Compiler le en ligne de commande.  
-Exécuter le en ligne de commande afin de voir afficher "Bonjour Jérome"
+Exécuter le en ligne de commande afin de voir afficher "Bonjour xxx"
