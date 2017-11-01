@@ -1,1 +1,5 @@
-Welcome to the pepiniere wiki!
+# Voici la liste des différents exercices
+
+## Java
+
+### Fondamentaux
