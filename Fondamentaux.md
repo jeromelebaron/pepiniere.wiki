@@ -8,7 +8,7 @@ Voir le test testRugissement de la classe fr.netapsys.pepiniere.javase.fondament
 
 ### Question 2
 
-Voir le test testDeuxRugissement de la classe fr.netapsys.pepiniere.javase.fondamentaux.Exercice1Test
+Voir le test testDeuxRugissements de la classe fr.netapsys.pepiniere.javase.fondamentaux.Exercice1Test
 
 ### Question 3
 
